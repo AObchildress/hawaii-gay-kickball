@@ -1,4 +1,6 @@
 import React, { useEffect, useState } from 'react';
+import TournamentGallery from './TournamentGallery';
+import TournamentResults from './TournamentResults';
 import {
   ArrowRight,
   Calendar,
@@ -140,6 +142,10 @@ const OPEN_COMMITTEES = [
   {
     name: 'Tournament',
     description: 'Help organize tournament registration, schedules, volunteers, fields, awards, and game-day operations.',
+  },
+  {
+    name: 'Fields & Umpires Committee',
+    description: 'Help keep league play safe, organized, consistent, and fair by coordinating field needs, monitoring conditions, supporting game-day operations, and recruiting and scheduling umpires.',
   },
 ];
 
@@ -443,6 +449,14 @@ export default function HawaiiGayKickballShell() {
         </div>
       </section>
 
+      <article aria-labelledby="classic-results-title" className="mx-auto mb-14 w-[calc(100%_-_2rem)] max-w-7xl overflow-hidden rounded-3xl border border-orange-100 bg-white shadow-lg">
+        <div className="bg-linear-to-br from-rose-800 via-orange-800 to-amber-800 p-6 text-white sm:p-8 lg:p-10">
+          <TournamentResults title="2026 Aloha Kickball Classic Results" className="scroll-mt-28" />
+          <a href="/2026-aloha-kickball-classic/" className="mt-5 inline-block font-bold text-white underline underline-offset-4 hover:text-amber-200">View the full tournament recap</a>
+        </div>
+        <TournamentGallery />
+      </article>
+
       {/* Committee Volunteers */}
       <section id="committees" className="bg-white px-4 py-20 scroll-mt-24">
         <div className="mx-auto max-w-7xl">
@@ -458,19 +472,16 @@ export default function HawaiiGayKickballShell() {
           <div className="mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-teal-700 to-slate-900 p-8 text-white shadow-xl md:p-10">
             <div className="grid items-center gap-8 md:grid-cols-[1fr_auto]">
               <div>
-                <span className="inline-flex rounded-full bg-amber-400 px-3 py-1 text-xs font-black uppercase tracking-[0.18em] text-slate-950">
-                  Highest Priority
-                </span>
-                <h3 className="mt-4 text-3xl font-black">Fields &amp; Umpires Committee</h3>
+                <h3 className="text-3xl font-black">Not sure where you fit?</h3>
                 <p className="mt-3 max-w-3xl text-lg leading-relaxed text-slate-200">
-                  Help keep league play safe, organized, consistent, and fair by coordinating field needs, monitoring conditions, supporting game-day operations, and recruiting and scheduling umpires.
+                  Tell us what you enjoy doing, and we’ll help you find the right committee.
                 </p>
               </div>
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-rose-500 px-7 py-4 font-extrabold text-white shadow-lg transition hover:-translate-y-1 hover:bg-rose-600"
+                className="inline-flex items-center justify-center rounded-xl bg-amber-300 px-7 py-4 font-extrabold text-slate-950 shadow-lg transition hover:bg-amber-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
-                I Want to Help <ArrowRight className="h-5 w-5" />
+                Contact the Board
               </a>
             </div>
           </div>
@@ -482,13 +493,6 @@ export default function HawaiiGayKickballShell() {
                 <p className="mt-3 leading-relaxed text-slate-600">{committee.description}</p>
               </article>
             ))}
-            <div className="flex flex-col items-start justify-center rounded-2xl border border-dashed border-teal-300 bg-teal-50 p-6">
-              <p className="font-bold text-teal-900">Not sure where you fit?</p>
-              <p className="mt-2 text-sm leading-relaxed text-teal-800">Tell us what you enjoy doing, and we’ll help you find the right committee.</p>
-              <a href="#contact" className="mt-4 inline-flex items-center gap-2 font-extrabold text-teal-700 hover:text-teal-900">
-                Contact the Board <ArrowRight className="h-4 w-4" />
-              </a>
-            </div>
           </div>
         </div>
       </section>

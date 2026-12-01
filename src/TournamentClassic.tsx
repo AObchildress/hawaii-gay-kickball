@@ -1,4 +1,5 @@
-import TournamentSchedule, { TournamentResults } from './TournamentSchedule';
+import TournamentResults from './TournamentResults';
+import TournamentSchedule from './TournamentSchedule';
 
 const weekendSchedule = [
   { day: 'Friday, Nov. 13', events: [
