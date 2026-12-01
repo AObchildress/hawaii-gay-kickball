@@ -12,6 +12,7 @@ import {
   MapPin,
   Menu,
   Sparkles,
+  Trophy,
   Users,
   X,
 } from 'lucide-react';
@@ -296,12 +297,18 @@ export default function HawaiiGayKickballShell() {
           <p className="text-lg md:text-xl text-slate-200 max-w-2xl mx-auto font-light">
             Join Hawaiʻi's largest inclusive adult sports league!
           </p>
-          <div className="pt-4 flex flex-col sm:flex-row justify-center gap-4">
+          <div className="mx-auto grid max-w-2xl gap-4 pt-4 sm:grid-cols-2">
             <a
               href="#season-11-registration"
               className="flex items-center justify-center gap-2 rounded-xl bg-amber-300 px-8 py-4 font-extrabold text-slate-950 shadow-lg transition hover:bg-amber-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
               <Users className="h-5 w-5" aria-hidden="true" /> Season 11 Registration
+            </a>
+            <a
+              href="#results"
+              className="flex items-center justify-center gap-2 rounded-xl bg-orange-400 px-6 py-4 font-extrabold text-slate-950 shadow-lg transition hover:bg-orange-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            >
+              <Trophy className="h-5 w-5 shrink-0" aria-hidden="true" /> 2026 Tournament Results &amp; Photos
             </a>
             <a
               href="#events"
